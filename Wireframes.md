@@ -13,4 +13,16 @@
 ### 2. Restaurant Goers
 ![Restaurant goer show page](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Normal%20User%20Show%20Page%20.png)
 
+## Restaurant 
+### 1. Create Restaurant 
+![Create Restaurant Form](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Create%20Restaurant%20form.png)
+### 2. Restaurant Show Page 
+![Restaurant Show Page](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Restaurant%20Show%20Page.png)
+
+## Reservation 
+### 1. Reservation Form
+
+## Reviews/Rating 
+### 1. Comment Form 
+![Rating Form](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Comment%20Form.png)
 

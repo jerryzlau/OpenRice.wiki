@@ -33,7 +33,7 @@
             * Routes: `/#/users/:reviewsId`
             * State: `reviews[:id]`
 
-     * `FavoritesShow` + FavoriteDestroy`
+     * `FavoritesShow` + `FavoriteDestroy`
        * Routes: `/#/users/:userId/:favorites[:id]`
        * State: `restaurant[:id]`, `user[:id]`, `favorites[:id]`
 

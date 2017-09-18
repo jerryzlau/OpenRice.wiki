@@ -13,7 +13,7 @@
 * `GET /api/restaurants/:id` - return a restaurant
 * `PATCH /api/restaurants/:id` - update a restaurant's info
 
-## `reservations` (very confused on how to do this)
+## `reservations` 
 * `POST /api/restaurants/:id/reservations` - create a reservation
 * `GET /api/restaurants/:id/reservations` - return a reservation for restaurant (Owner View)
 * `GET /api/users/:id/reservations/:id` - return a reservation for user 

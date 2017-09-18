@@ -15,15 +15,16 @@
 | ------------- |:------------:| -----:   |
 | id    | integer | not null, primary key |
 | owner_id| integer | not null |
+| price_range | integer | not null |
 | address | string | not null |
+| cusine_type | string | not null |
+| phone_num | string | not null |
+| website | string | not null |
+| dining_style | string | not null |
+| description | text | not null |
 | open_time | time | not null |
 | close_time | time | not null |
-| cusine_type | string | not null |
-| phone_num | integer | not null |
-| website | string | not null |
-| description | text | not null |
-| dining_style | string | not null |
-| price_range | integer | not null |
+
 
 ## reviews 
 | column name   | Data Type    | Details  |
@@ -31,8 +32,9 @@
 | id    | integer | not null, primary key |
 | author_id| integer | not null |
 | restaurant_id| integer | not null |
-| comment | text | not null |
 | rating | integer | not null |
+| comment | text | not null |
+
 
 ## reservations
 | column name   | Data Type    | Details  |
@@ -40,6 +42,7 @@
 | id    | integer | not null, primary key |
 | customer_id| integer | not null |
 | restaurant_id| integer | not null |
+| num_ppl | integer | not null |
 | book_time | time | not null |
 | book_date | date | not null |
 

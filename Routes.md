@@ -23,6 +23,7 @@
 ## `reviews`
 * `POST /api/restaurants/:id/reviews` - create a review 
 * `GET /api/restaurants/:id/reviews` - return relevant reviews(params/data)
+* `GET /api/reviews` - return all reviews 
 * `GET /api/reviews/:id` - return a review 
 * `PATCH /api/reviews/:id` - update a review
 * `DELETE /api/reviews/:id` - Destroy a review

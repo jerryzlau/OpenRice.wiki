@@ -76,7 +76,7 @@ State: none (will be made with separate ajax)
         * Routes: `/#/restaurants/new`
         * State: `restaurants[:id]`, `users[:id]`, `reservations[:id]`
      * or `ReservationsShow`
-        * Routes: `/#/reservations/:reservations[:id]
+        * Routes: `/#/reservations/:reservations[:id]`
         * State: `restaurants[:id], `reservations[:id]
 
      * `RestaurantReviewsShow`

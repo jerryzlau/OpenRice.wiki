@@ -8,6 +8,7 @@ OpenRice, an OpenTable clone, is a restaurant reservation app that also allows u
 
 ## 4. Restaurants 
 * Restaurant Owners can create, view (index and show), and edit restaurant
+* Restaurant has show page
 * Adequate styling 
 * Smooth, bug-free navigation 
 * Adequate and appropriate seeds to demonstrate the feature

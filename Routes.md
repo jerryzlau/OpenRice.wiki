@@ -10,11 +10,11 @@
 * `PATCH /api/restaurants/:id` - update a restaurant's info
 
 ## `reservations` (very confused on how to do this)
-* `POST /api/reservations` - create a reservation
+* `POST /api/restaurants/reservations` - create a reservation
 * `GET /api/reservations` - return relevant reservations(params/data)
-* `GET /api/restaurants/reservations/:id` - return a reservation for restaurant
+* `GET /api/restaurants/reservations/:id` - return a reservation for restaurant (Owner View)
 * `GET /api/users/reservations/:id` - return a reservation for user 
-* `PATCH /api/reservations/:id` - update a reservation
+* `PATCH /api/users/reservations/:id` - update a reservation
 * `DELETE /api/reservations/:id` - Destroy a reservation
 
 ## `reviews`

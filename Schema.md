@@ -7,7 +7,7 @@
 | email    | string | not null |
 | password_digest    | string | not null |
 | session_token   | string | not null |
-| primary_location    | string | not null |
+| primary_city    | string | not null |
 | owner    | boolean | default: false |
 
 ## restaurants 

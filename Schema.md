@@ -42,7 +42,7 @@
 | restaurant_id| integer | not null |
 | book_time | time | not null |
 | book_date | date | not null |
-| num_ppl | integer | not null |
+
 
 
 ## favorites

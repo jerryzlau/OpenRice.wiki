@@ -20,7 +20,7 @@
        * State: `reservatons[:id]`, `user[:id]`
        * Components: 
          * `ReservationsEdit` + `ReservationsDestroy`
-           * Routes: `/#/users/:userId/:reservations[:id]
+           * Routes: `/#/users/:userId/:reservations[:id]`
            * State: `reservatons[:id]`, `user[:id]`
 
      * `History`(Past Reservations) + `ReviewsNew` + `ReviewsEdit` + `ReviewsShow` (Add this to wireframes!!)
@@ -34,7 +34,7 @@
             * State: `reviews[:id]`
 
      * `FavoritesShow` + FavoriteDestroy`
-       * Routes: `/#/users/:userId/:favorites[:id]
+       * Routes: `/#/users/:userId/:favorites[:id]`
        * State: `restaurant[:id]`, `user[:id]`, `favorites[:id]`
 
 ## RestaurantSearch 

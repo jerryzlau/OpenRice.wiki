@@ -5,21 +5,14 @@
     * `MainPage`
 
 ## NavBar
-* `NavBar`
-  * Components: 
-    * `SessionButtonsContainer` + `SessionButtons`
-       * State: `session`
-    * `CurrentLocation`
+* Components: 
+  * `SessionButtonsContainer` + `SessionButtons`
+     * State: `session`
        
 **Note:** All other components are rendered inside of `MainPage`
 
-## Session 
-* `SessionButtonContainer` + `SessionButtons`
-   * Routes: `/#/signup`, `/#/login`
-   * State: `errors.login`
-
 ## UserProfile
-* `ProfileContainer` + `UserIndex`
+* `ProfileContainer` + `UserIndex` 
    * Route: `/#/users/:userId`
    * State: `user`, `reservations`, `reviews`, `favorites`
    * Components: 
@@ -36,7 +29,7 @@
          * `ReviewsNew`
             * Routes: `/#/users/:userId/reviews/new`
             * State: `users[:id]`
-         * `ReviewsEdit` + `ReviewsShow`
+         * `ReviewsEdit` + `ReviewsShow` + `ReviewsDestroy`
             * Routes: `/#/users/:reviewsId`
             * State: `reviews[:id]`
 
@@ -71,22 +64,43 @@ State: none (will be made with separate ajax)
      * `RestaurantInfo` + `RestaurantAbout`
         * Routes: `/#/restaurants/:restaurantId`
         * State: `restaurants[:id]`
+        * Components: 
+          * `FavoritesNew` 
+            * Routes: `/#/favorites/new`
+            * State: `restaurant[:id]`, `users[:id]`
+          * or `FavoritesDestroy`
+            * Routes: `/#/favorites/:favoritesId`
+            * State: `favorites[:id]`
+
      * `ReservationsNew`
-        * Routes: `/#/restaurants/:restaurantsId`
+        * Routes: `/#/restaurants/new`
         * State: `restaurants[:id]`, `users[:id]`, `reservations[:id]`
+     * or `ReservationsShow`
+        * Routes: `/#/reservations/:reservations[:id]
+        * State: `restaurants[:id], `reservations[:id]
+
      * `RestaurantReviewsShow`
         * Routes: `/#/restaurants/:restaurantsId`
         * State: `restaurants[:id]
 
 #Components that only exist as part of another page
+## Session 
+* `SessionButtonContainer` + `SessionButtons`
+   * Routes: `/#/signup`, `/#/login`
+   * State: `errors.login`
+
 ## Reservation 
 * `ReservationsFormContainer` + `ReservationsNew`
    * Routes: `/#/reservations/new`
-   * State: `restaurants[:id]`, `users[:id]`, `reservations[:id]`
+   * State: `restaurants[:id]`, `users[:id]`
 
 * `ReservationsEdit` + `ReservationsDestroy` (edit and destroy can only be done in user profile)
    * Routes: `/#/users/:userId/reservations/reservations[:id]`
    * State: `reservations[:id]`, `users[:id]`
+
+* `ReservationsShow`
+   * Routes: `/#/reservations/:reservationId`
+   * State: `restaurants[:id]`, `reservations[:id]`
 
 ## Reviews
 * `ReviewsNew`
@@ -96,4 +110,16 @@ State: none (will be made with separate ajax)
 * `ReviewsShow` 
    * Routes: `/#/reviews/:reviewId`
    * State: `restaurants[:id]`, `users[:id]`
+
+* `ReviewsEdit` + `ReviewsDestory`
+   * Routes: `/#/reviews/:reviewId`
+   * State: `reviews[:id]`, `users[:id]`
    
+## Favorites 
+* `FavoritesNew`
+   * Routes: `/#/favorites/new`
+   * State: `users[:id]`, `restaurants[:id]`
+
+* `FavoritesDestory`
+   * Routes: `/#/favorites/:favoritesId`
+   * State: `user[:id]`, `restaurants[:id]`

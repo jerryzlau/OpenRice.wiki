@@ -1,11 +1,11 @@
 ## Home Page
-![Home Page with search Form](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Home%20Page%20Search%20Form.png)
+![Home Page ](https://github.com/jerryzlau/OpenRice/blob/master/docs/wireframes/Home%20Page%20Search%20Form.png)
 
 ## Auth
 ### 1. Sign Up Form
-![Sign Up Form](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Sign%20Up%20Form.png)
+![Sign Up Form](https://github.com/jerryzlau/OpenRice/blob/master/docs/wireframes/Sign%20Up%20Form.png)
 ### 2. Session Form 
-![Session Form](https://github.com/jerryzlau/OpenRice/blob/master/wireframes/Sign%20In%20Form.png)
+![Log in form](https://github.com/jerryzlau/OpenRice/blob/master/docs/wireframes/Sign%20In%20Form.png)
 
 ## Dashboard/ Profile
 ### 1. Restaurant Owners

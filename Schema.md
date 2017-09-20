@@ -17,6 +17,7 @@
 | owner_id| integer | not null |
 | price_range | integer | not null |
 | capacity | integer | not null |
+| name | string | not null |
 | address | string | not null |
 | cusine_type | string | not null |
 | phone_num | string | not null |

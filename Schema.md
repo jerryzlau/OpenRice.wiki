@@ -15,7 +15,8 @@
 | ------------- |:------------:| -----:   |
 | id    | integer | not null, primary key |
 | owner_id| integer | not null |
-| price_range | integer | not null |
+| start_price | integer | not null |
+| end_price | integer | not null |
 | capacity | integer | not null |
 | name | string | not null |
 | address | string | not null |

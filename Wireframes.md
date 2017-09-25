@@ -19,7 +19,7 @@
 ### 2. Restaurant Show Page (Customer) + reservation
 ![Customer restaurant show page](https://github.com/jerryzlau/OpenRice/blob/master/docs/wireframes/Restaurant%20Show%20Page.png)
 ### 3. Restaurant Show Page (Restaurant Owner) + reservation status
-![Restaurant Owner show page](https://github.com/jerryzlau/OpenRice/blob/master/docs/wireframes/Restaurant%20Owner%20Show%20Page.png)
+![Restaurant Owner show page](https://github.com/jerryzlau/OpenRice/blob/master/docs/wireframes/Restaurant%20show%20page%20(owner).png)
 
 ## Reviews/Rating 
 ### 1. Comment Form 

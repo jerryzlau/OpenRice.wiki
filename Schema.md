@@ -35,9 +35,11 @@
 | id    | integer | not null, primary key |
 | author_id| integer | not null |
 | restaurant_id| integer | not null |
-| rating | integer | not null |
+| food | integer | not null |
+| ambience | integer | not null |
+| service | integer | not null |
+| value | integer | not null |
 | comment | text | not null |
-
 
 ## reservations
 | column name   | Data Type    | Details  |
